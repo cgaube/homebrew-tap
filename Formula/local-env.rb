@@ -3,9 +3,9 @@
 class LocalEnv < Formula
   desc "HTTPS *.dev.test for your containers, plus templates from your git repos"
   homepage "https://github.com/cgaube/local-env"
-  url "https://github.com/cgaube/local-env/releases/download/v0.10.0/local-env"
-  version "0.10.0"
-  sha256 "41ecb7662e32971cec519686f1f3dd1f339065cc086ba4d5bc21b6f644ccda0b"
+  url "https://github.com/cgaube/local-env/releases/download/v0.11.0/local-env"
+  version "0.11.0"
+  sha256 "c45b95aab8957ec8615378925518ade4b16f20a8330b103a41ca578e9e02156c"
   license "MIT"
 
   # Apple Silicon Macs only. local-env setup configures dnsmasq (wildcard
